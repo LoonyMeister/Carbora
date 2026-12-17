@@ -1,0 +1,51 @@
+:root {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    width: inherit;
+    height: inherit;
+    margin: 0px;
+    padding: 0px;
+    min-height: 100vh;
+    background-image: linear-gradient(to bottom, #fff, #ADF802, #000);
+    background-repeat: no-repeat;
+}
+
+.title-box {
+    display: flex;
+    justify-content: center;
+}
+
+.title-box img {
+    width: 300px;
+    height: auto;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.tabs ul {
+    display: flex;
+    gap: 3em;
+    padding: 0;
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    src: url('./fonts/PlusJakartaSans-VariableFont_wght.ttf') format('truetype');
+    font-style: normal;
+    font-display: swap;
+    color: #fff;
+    list-style-type: none;
+}
+
+.dash {
+    display: flex;
+}
+
+.Co2 {
+    color: #000;
+}
